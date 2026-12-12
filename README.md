@@ -1,3 +1,5 @@
+> **Recovered project:** This repository was recovered from my previously banned GitHub account [@ShubhamKumarSahu-svg](https://github.com/ShubhamKumarSahu-svg) and is now maintained by [@ershubhamkrsahu](https://github.com/ershubhamkrsahu).
+
 # Frontend Mentor Projects
 
 Welcome to my Frontend Mentor Projects repository! Here you'll find a collection of projects I've completed from **Frontend Mentor**, a great platform designed to improve front-end development skills through **real-world** projects.
